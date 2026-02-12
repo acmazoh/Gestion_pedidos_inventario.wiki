@@ -1,2 +1,3 @@
-Welcome to the Gestion_pedidos_inventario wiki!
+# Product Vision
+[[images/product_vision.jpeg]]
 
