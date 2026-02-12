@@ -1,3 +1,3 @@
 # Product Vision
-[[images/product_vision.jpeg]]
+[[fig/product_vision.jpeg]]
 
