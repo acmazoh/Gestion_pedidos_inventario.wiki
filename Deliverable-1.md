@@ -4,14 +4,14 @@
 # Requisitos:
 | # | Requisito | Descripción |
 | :--- | :---: | :--- |
-| FR01 | Datos | El sistema deberá permitir al usuario crear un nuevo pedido asociado a una mesa o a un pedido en línea. |
-| FR02 | Datos | El sistema deberá permitir al usuario modificar un pedido mientras este se encuentre activo. |
-| FR03 | Datos | El sistema deberá permitir al usuario confirmar un pedido. |
-| FR04 | Datos | Si el inventario disponible es insuficiente, el sistema deberá impedir la confirmación del pedido y mostrar un mensaje de error. |
-| FR05 | Datos | Después de que un pedido sea confirmado, el sistema deberá actualizar automáticamente la cantidad de ingredientes en el inventario. |
-| FR06 | Datos | El sistema deberá mostrar los pedidos activos al personal de cocina en tiempo real |
-| FR07 | Datos | El sistema deberá permitir al usuario actualizar el estado de un pedido (en preparación, listo, entregado). |
-| FR08 | Datos | Después de que un pedido sea entregado, el sistema deberá registrar la venta en el historial de ventas. |
+| FR01 | Crear pedido | El sistema deberá permitir al usuario crear un nuevo pedido asociado a una mesa o a un pedido en línea. |
+| FR02 | Modificar pedido | El sistema deberá permitir al usuario modificar un pedido mientras este se encuentre activo. |
+| FR03 | Confirmar pedido | El sistema deberá permitir al usuario confirmar un pedido. |
+| FR04 | Verificar Stock | Si el inventario disponible es insuficiente, el sistema deberá impedir la confirmación del pedido y mostrar un mensaje de error. |
+| FR05 | Reducir Stock | Después de que un pedido sea confirmado, el sistema deberá actualizar automáticamente la cantidad de ingredientes en el inventario. |
+| FR06 | Comanda | El sistema deberá mostrar los pedidos activos al personal de cocina en tiempo real |
+| FR07 | Estado | El sistema deberá permitir al usuario actualizar el estado de un pedido (en preparación, listo, entregado). |
+| FR08 | Registro venta | Después de que un pedido sea entregado, el sistema deberá registrar la venta en el historial de ventas. |
 | FR09 | Datos | El sistema deberá permitir al administrador crear, actualizar y eliminar productos del menú. |
 | FR10 | Datos | El sistema DEBERÁ permitir al administrador gestionar la información y cantidades de los ingredientes. |
 | FR11 | Datos | El sistema deberá permitir al administrador consultar los niveles actuales de inventario |
