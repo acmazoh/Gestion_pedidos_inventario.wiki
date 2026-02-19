@@ -3,6 +3,12 @@
 
 | # | Requisito | Descripción |
 | :--- | :---: | ---: |
+| FR01 | Datos | El sistema deberá permitir al usuario crear un nuevo pedido asociado a una mesa o a un pedido en línea. |
+| Datos | Datos | Datos |
+| Datos | Datos | Datos |
+| Datos | Datos | Datos |
+| Datos | Datos | Datos |
+| Datos | Datos | Datos |
 | Datos | Datos | Datos |
 | Datos | Datos | Datos |
 | Datos | Datos | Datos |
