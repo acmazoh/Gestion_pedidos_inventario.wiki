@@ -3,7 +3,7 @@
 
 # Requisitos:
 | # | Requisito | Descripción |
-| --- | ---: | ---: |
+| :--- | :---: | :--- |
 | FR01 | Datos | El sistema deberá permitir al usuario crear un nuevo pedido asociado a una mesa o a un pedido en línea. |
 | FR02 | Datos | El sistema deberá permitir al usuario modificar un pedido mientras este se encuentre activo. |
 | FR03 | Datos | El sistema deberá permitir al usuario confirmar un pedido. |
