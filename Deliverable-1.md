@@ -1,6 +1,13 @@
 # Product Vision
 [[fig/product_vision.jpeg]]
 
+| # | Requisito | Descripción |
+| :--- | :---: | ---: |
+| Datos | Datos | Datos |
+| Datos | Datos | Datos |
+| Datos | Datos | Datos |
+| Datos | Datos | Datos |
+| Datos | Datos | Datos |
 # Requisitos:
 #### Requisito #1: El sistema deberá permitir al usuario crear un nuevo pedido asociado a una mesa o a un pedido en línea.
 #### Requisito #2: El sistema deberá permitir al usuario modificar un pedido mientras este se encuentre activo.
