@@ -12,15 +12,15 @@
 | FR06 | Comanda | El sistema deberá mostrar los pedidos activos al personal de cocina en tiempo real |
 | FR07 | Estado | El sistema deberá permitir al usuario actualizar el estado de un pedido (en preparación, listo, entregado). |
 | FR08 | Registro venta | Después de que un pedido sea entregado, el sistema deberá registrar la venta en el historial de ventas. |
-| FR09 | Datos | El sistema deberá permitir al administrador crear, actualizar y eliminar productos del menú. |
-| FR10 | Datos | El sistema DEBERÁ permitir al administrador gestionar la información y cantidades de los ingredientes. |
-| FR11 | Datos | El sistema deberá permitir al administrador consultar los niveles actuales de inventario |
-| FR12 | Datos | El sistema deberá generar la factura correspondiente con el cliente. |
-| FR13 | Datos | El sistema deberá proceder y autenticar el pago de la factura. |
-| FR14 | Datos | El sistema debería permitir al administrador consultar el historial de pedidos. |
-| FR15 | Datos | El sistema deberá ser capaz de generar reportes diarios de ventas |
-| FR16 | Datos | El sistema debería permitir al usuario buscar productos del menú por nombre o categoría |
-| FR17 | Datos | El sistema podría exportar los reportes de ventas en formatos PDF o Excel. |
-| FR18 | Datos | El sistema podría mostrar estadísticas gráficas de ventas y tendencias del inventario |
-| FR19 | Datos | Si la cantidad de un ingrediente cae por debajo del nivel mínimo establecido, el sistema debería notificar al administrador |
-| FR20 | Datos | El sistema deberá permitir al administrador asignar roles a los usuarios |
+| FR09 |  | El sistema deberá permitir al administrador crear, actualizar y eliminar productos del menú. |
+| FR10 |  | El sistema DEBERÁ permitir al administrador gestionar la información y cantidades de los ingredientes. |
+| FR11 |  | El sistema deberá permitir al administrador consultar los niveles actuales de inventario |
+| FR12 |  | El sistema deberá generar la factura correspondiente con el cliente. |
+| FR13 |  | El sistema deberá proceder y autenticar el pago de la factura. |
+| FR14 |  | El sistema debería permitir al administrador consultar el historial de pedidos. |
+| FR15 |  | El sistema deberá ser capaz de generar reportes diarios de ventas |
+| FR16 |  | El sistema debería permitir al usuario buscar productos del menú por nombre o categoría |
+| FR17 | | El sistema podría exportar los reportes de ventas en formatos PDF o Excel. |
+| FR18 |  | El sistema podría mostrar estadísticas gráficas de ventas y tendencias del inventario |
+| FR19 |  | Si la cantidad de un ingrediente cae por debajo del nivel mínimo establecido, el sistema debería notificar al administrador |
+| FR20 |  | El sistema deberá permitir al administrador asignar roles a los usuarios |
