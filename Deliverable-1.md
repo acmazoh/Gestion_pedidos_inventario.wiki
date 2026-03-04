@@ -1,26 +1,49 @@
+# Restin - Sistema POS para Restaurantes
+
+Restin es un sistema POS diseñado para establecimientos de comidas rápidas y restaurantes, que permite gestionar ventas, inventario y reportes de manera eficiente.
+
+---
+
+## Objetivo General
+
+Desarrollar un sistema POS web que permita a restaurantes gestionar pedidos, facturación e inventario de forma centralizada y segura.
+
+---
+
+## Equipo de Trabajo
+
+- Andrés Mazo – Product Owner
+- Sebastian Salazar – Scrum Master
+- Andrés Mazo – Developer
+
+---
+
+## Tecnologías Utilizadas 
+
+- Backend: Python + Django
+- Frontend: HTML + CSS (Bootstrap)
+- Base de datos: PostgreSQL 
+- Control de versiones: Git + GitHub
+- Metodología: Scrum
+
+---
+
+##  Fecha de Inicio
+05/02/2026
+
+##  Fecha Estimada de Finalización
+04/06/2026
+
+---
+
+## Documentación
+
+- [Product Vision Board](./1.-Product-Vision-Board)
+- [Alcance del Proyecto](./2.-Alcance-del-Proyecto)
+- [Requisitos](./3.-Requisitos)
+- [Reuniones y Planificación](./4.-Reuniones-y-Planificación)
+- [Arquitectura del Sistema](./5.-Arquitectura-del-Sistema)
+
+
 # Product Vision
 [[fig/product_vision.jpeg]]
-
-# Requisitos:
-| # | Requisito | Descripción |
-| :--- | :---: | :--- |
-| FR01 | Crear pedido | El sistema deberá permitir al usuario crear un nuevo pedido asociado a una mesa o a un pedido en línea. |
-| FR02 | Modificar pedido | El sistema deberá permitir al usuario modificar un pedido mientras este se encuentre activo. |
-| FR03 | Confirmar pedido | El sistema deberá permitir al usuario confirmar un pedido. |
-| FR04 | Verificar Stock | Si el inventario disponible es insuficiente, el sistema deberá impedir la confirmación del pedido y mostrar un mensaje de error. |
-| FR05 | Reducir Stock | Después de que un pedido sea confirmado, el sistema deberá actualizar automáticamente la cantidad de ingredientes en el inventario. |
-| FR06 | Comanda | El sistema deberá mostrar los pedidos activos al personal de cocina en tiempo real |
-| FR07 | Estado | El sistema deberá permitir al usuario actualizar el estado de un pedido (en preparación, listo, entregado). |
-| FR08 | Registro venta | Después de que un pedido sea entregado, el sistema deberá registrar la venta en el historial de ventas. |
-| FR09 |  | El sistema deberá permitir al administrador crear, actualizar y eliminar productos del menú. |
-| FR10 |  | El sistema DEBERÁ permitir al administrador gestionar la información y cantidades de los ingredientes. |
-| FR11 |  | El sistema deberá permitir al administrador consultar los niveles actuales de inventario |
-| FR12 |  | El sistema deberá generar la factura correspondiente con el cliente. |
-| FR13 |  | El sistema deberá proceder y autenticar el pago de la factura. |
-| FR14 |  | El sistema debería permitir al administrador consultar el historial de pedidos. |
-| FR15 |  | El sistema deberá ser capaz de generar reportes diarios de ventas |
-| FR16 |  | El sistema debería permitir al usuario buscar productos del menú por nombre o categoría |
-| FR17 | | El sistema podría exportar los reportes de ventas en formatos PDF o Excel. |
-| FR18 |  | El sistema podría mostrar estadísticas gráficas de ventas y tendencias del inventario |
-| FR19 |  | Si la cantidad de un ingrediente cae por debajo del nivel mínimo establecido, el sistema debería notificar al administrador |
-| FR20 |  | El sistema deberá permitir al administrador asignar roles a los usuarios |
