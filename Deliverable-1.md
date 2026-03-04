@@ -45,5 +45,3 @@ Desarrollar un sistema POS web que permita a restaurantes gestionar pedidos, fac
 - [Arquitectura del Sistema](./5.-Arquitectura-del-Sistema)
 
 
-# Product Vision
-[[fig/product_vision.jpeg]]
