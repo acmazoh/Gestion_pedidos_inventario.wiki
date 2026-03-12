@@ -12,9 +12,9 @@ Desarrollar un sistema POS web que permita a restaurantes gestionar pedidos, fac
 
 ## Equipo de Trabajo
 
-- Andrés Mazo – Product Owner
+- Mario Andrés Jaramillo – Product Owner
 - Sebastian Salazar – Scrum Master
-- Andrés Mazo – Developer
+- Andrés Camilo Mazo – Developer
 
 ---
 
