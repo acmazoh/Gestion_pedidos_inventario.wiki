@@ -43,4 +43,5 @@ Desarrollar un sistema POS web que permita a restaurantes gestionar pedidos, fac
 - [Requisitos](./3.-Requisitos)
 - [Reuniones y Planificación](./4.-Reuniones-y-Planificación)
 - [Arquitectura del Sistema](./5.-Arquitectura-del-Sistema)
+- [Identidad de marca](./6.-Identidad-de-marca)
 
